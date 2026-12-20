@@ -38,8 +38,7 @@ window.LINKS_CONFIG = {
     whatsappDisplay: "+20 155 461 2439",
     telegramUrl: "https://t.me/Jvlock",
     discordUsername: "fares_noser",
-    // Optional: Add your 17-19 digit Discord User ID here to open your DM profile directly via discord.com/users/<ID>
-    discordUserId: "",
+    discordUserId: "1178744869242544231",
     portfolioUrl: "https://fares-nosair.github.io/freelance-portfolio/",
     linkedinUrl: "https://www.linkedin.com/in/fares-nosair/",
     githubUrl: "https://github.com/Fares-Nosair",
@@ -68,9 +67,7 @@ window.LINKS_CONFIG = {
       icon: "discord",
       labelEn: "Discord (fares_noser)",
       labelAr: "ديسكورد (fares_noser)",
-      url: "https://discord.com/channels/@me",
-      copyValue: "fares_noser",
-      copyOnClick: true,
+      url: "https://discord.com/users/1178744869242544231",
       accent: "#5865F2",
     },
     {
@@ -145,9 +142,8 @@ window.LINKS_CONFIG = {
           titleAr: "تواصل عبر ديسكورد",
           subtitleEn: "fares_noser • Direct message",
           subtitleAr: "fares_noser • رسالة مباشرة",
-          url: "https://discord.com/channels/@me",
+          url: "https://discord.com/users/1178744869242544231",
           copyValue: "fares_noser",
-          copyOnClick: true,
         },
         {
           icon: "phone",
