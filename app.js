@@ -74,7 +74,7 @@
   let currentLang =
     queryLang === "ar" || queryLang === "en"
       ? queryLang
-      : localStorage.getItem("links_lang") || CFG.defaultLang || "ar";
+      : localStorage.getItem("links_lang") || CFG.defaultLang || "en";
 
   let currentTheme =
     localStorage.getItem("links_theme") ||

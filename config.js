@@ -7,8 +7,8 @@
  */
 
 window.LINKS_CONFIG = {
-  // Default language: "ar" or "en" (visitors can toggle anytime, or pass ?lang=ar / ?lang=en)
-  defaultLang: "ar",
+  // Default language: "en" or "ar" (visitors can toggle anytime, or pass ?lang=ar / ?lang=en)
+  defaultLang: "en",
 
   // Profile identity
   profile: {
