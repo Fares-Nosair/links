@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fares Nosair | فارس نصير — Links &amp; Contact</title>
+  <meta name="description" content="Fares Nosair — AI Engineer, Data Analyst &amp; Web Developer. All social profiles, freelance platforms, portfolio, and direct contact links in one place." />
+  <meta name="theme-color" content="#070B14" />
+
+  <!-- Open Graph / Social Sharing Preview -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://fares-nosair.github.io/links/" />
+  <meta property="og:title" content="Fares Nosair | فارس نصير — Official Links" />
+  <meta property="og:description" content="AI Engineer • Data Analyst • Web Developer. Connect via WhatsApp, LinkedIn, GitHub, Portfolio &amp; Freelance platforms." />
+  <meta property="og:image" content="https://fares-nosair.github.io/links/assets/avatar.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Fares Nosair | فارس نصير — Official Links" />
+  <meta name="twitter:description" content="AI Engineer • Data Analyst • Web Developer. All contact &amp; social links in one place." />
+  <meta name="twitter:image" content="https://fares-nosair.github.io/links/assets/avatar.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2338BDF8'/%3E%3Cstop offset='100%25' stop-color='%23818CF8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='9' fill='%23070B14'/%3E%3Cpath d='M10 9h12v3.6h-7.8v3.2h6.4v3.4h-6.4V24H10V9z' fill='url(%23g)'/%3E%3C/svg%3E" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Layers -->
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- Floating Top Controls -->
+  <header class="top-bar">
+    <div class="top-bar-inner">
+      <div class="top-bar-group">
+        <button type="button" class="pill-btn" id="shareBtn" aria-label="Share page">
+          <span class="btn-icon" id="shareBtnIcon"></span>
+          <span class="btn-label" id="shareBtnLabel">مشاركة</span>
+        </button>
+        <button type="button" class="pill-btn icon-only" id="qrBtn" aria-label="Show QR Code" title="QR Code">
+          <span class="btn-icon" id="qrBtnIcon"></span>
+        </button>
+      </div>
+
+      <div class="top-bar-group">
+        <button type="button" class="pill-btn" id="langBtn" aria-label="Switch language">
+          <span class="lang-badge" id="langBtnLabel">EN</span>
+        </button>
+        <button type="button" class="pill-btn icon-only" id="themeBtn" aria-label="Toggle theme">
+          <span class="btn-icon" id="themeBtnIcon"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Single-Column Bio Hub -->
+  <main class="hub-container">
+    <!-- Hero Profile Card -->
+    <section class="profile-card reveal" aria-label="Profile">
+      <div class="avatar-shell">
+        <div class="avatar-ring">
+          <img
+            id="profileAvatar"
+            class="avatar-img"
+            src="./assets/avatar.jpg"
+            alt="Fares Nosair"
+            width="116"
+            height="116"
+            loading="eager"
+          />
+        </div>
+        <span class="online-indicator" id="onlineDot" title="Available"></span>
+      </div>
+
+      <div class="status-pill" id="statusPill">
+        <span class="status-dot"></span>
+        <span id="statusText"></span>
+      </div>
+
+      <h1 class="profile-name">
+        <span id="profileName"></span>
+        <span class="verified-badge" id="verifiedBadge" aria-label="Verified"></span>
+      </h1>
+
+      <p class="profile-handle" id="profileHandle" dir="ltr"></p>
+      <p class="profile-role" id="profileRole"></p>
+      <p class="profile-bio" id="profileBio"></p>
+
+      <div class="skill-tags" id="skillTags" aria-label="Specialties"></div>
+
+      <!-- Quick Circular Icon Bar -->
+      <nav class="quick-actions" id="quickActions" aria-label="Quick contact links"></nav>
+
+      <!-- Save Contact (vCard) CTA -->
+      <div class="profile-cta-row">
+        <button type="button" class="vcard-btn" id="vcardBtn">
+          <span class="btn-icon" id="vcardBtnIcon"></span>
+          <span id="vcardBtnLabel"></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Featured Portfolio Spotlight -->
+    <section class="featured-wrap reveal" id="featuredWrap" aria-label="Featured link"></section>
+
+    <!-- Grouped Link Sections -->
+    <div class="sections-stack" id="sectionsStack"></div>
+
+    <!-- Open-Source Projects Showcase -->
+    <section class="link-section reveal" id="projectsSection" aria-label="Open-source projects"></section>
+
+    <!-- Footer -->
+    <footer class="hub-footer reveal">
+      <p class="footer-location" id="footerLocation"></p>
+      <p class="footer-credit">
+        <span id="footerCopy"></span>
+      </p>
+    </footer>
+  </main>
+
+  <!-- QR Code Share Modal -->
+  <div class="modal-backdrop" id="qrModal" hidden role="dialog" aria-modal="true" aria-labelledby="qrModalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="qrCloseBtn" aria-label="Close modal">&times;</button>
+      <div class="modal-header">
+        <h2 id="qrModalTitle"></h2>
+        <p id="qrModalDesc"></p>
+      </div>
+      <div class="qr-frame" id="qrContainer"></div>
+      <div class="modal-url-box" dir="ltr">
+        <span id="qrUrlText"></span>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="modal-btn primary" id="copyPageUrlBtn"></button>
+        <button type="button" class="modal-btn secondary" id="downloadQrBtn"></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Lightweight Client-Side QR Code Generator -->
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js" defer></script>
+  <script src="./config.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>
